@@ -1,0 +1,12 @@
+test_bad_url (test_queue.Checks) ... ok
+test_both_duplicates (test_queue.Checks) ... ok
+test_clean (test_queue.Checks) ... ok
+test_whitespace (test_queue.Checks) ... ok
+test_letters_in_port (test_regression.Regression) ... ok
+test_port_too_large (test_regression.Regression) ... ok
+test_valid_custom_port (test_regression.Regression) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK

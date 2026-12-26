@@ -1,0 +1,58 @@
+[
+  {
+    "id": "A1",
+    "title": "Checking a microphone",
+    "description": "A practical guide to checking a microphone",
+    "alt": "Diagram for checking a microphone",
+    "url": "https://example.org/0"
+  },
+  {
+    "id": "A2",
+    "title": "Recording levels",
+    "description": "",
+    "alt": "Diagram for recording levels",
+    "url": "https://example.org/1"
+  },
+  {
+    "id": "A3",
+    "title": "Room noise",
+    "description": "A practical guide to room noise",
+    "alt": " ",
+    "url": "https://example.org/2"
+  },
+  {
+    "id": "A4",
+    "title": "Saving a session",
+    "description": "A practical guide to saving a session",
+    "alt": "Diagram for saving a session",
+    "url": "https://example.org/3"
+  },
+  {
+    "id": "A5",
+    "title": "Export settings",
+    "description": "A practical guide to export settings",
+    "alt": "Diagram for export settings",
+    "url": "example.org/export"
+  },
+  {
+    "id": "A6",
+    "title": "Cable selection",
+    "description": "A practical guide to cable selection",
+    "alt": "Diagram for cable selection",
+    "url": "https://example.org/5"
+  },
+  {
+    "id": "A7",
+    "title": "Headphone mixes",
+    "description": "A practical guide to headphone mixes",
+    "alt": "Diagram for headphone mixes",
+    "url": "https://example.org/6"
+  },
+  {
+    "id": "A7",
+    "title": "Session backups",
+    "description": "A practical guide to session backups",
+    "alt": "Diagram for session backups",
+    "url": "https://example.org/7"
+  }
+]

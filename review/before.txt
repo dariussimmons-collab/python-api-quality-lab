@@ -1,0 +1,27 @@
+FF.
+======================================================================
+FAIL: test_letters_in_port (__main__.Regression)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_regression.py", line 14, in test_letters_in_port
+    self.assertEqual(self.route('https://example.org:abc/a'),'repair')
+AssertionError: 'editor review' != 'repair'
+- editor review
++ repair
+
+
+======================================================================
+FAIL: test_port_too_large (__main__.Regression)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_regression.py", line 16, in test_port_too_large
+    self.assertEqual(self.route('https://example.org:70000/a'),'repair')
+AssertionError: 'editor review' != 'repair'
+- editor review
++ repair
+
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+FAILED (failures=2)

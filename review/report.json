@@ -1,0 +1,60 @@
+[
+  {
+    "id": "A1",
+    "title": "Checking a microphone",
+    "flags": [],
+    "route": "editor review"
+  },
+  {
+    "id": "A2",
+    "title": "Recording levels",
+    "flags": [
+      "missing description"
+    ],
+    "route": "repair"
+  },
+  {
+    "id": "A3",
+    "title": "Room noise",
+    "flags": [
+      "missing alt"
+    ],
+    "route": "repair"
+  },
+  {
+    "id": "A4",
+    "title": "Saving a session",
+    "flags": [],
+    "route": "editor review"
+  },
+  {
+    "id": "A5",
+    "title": "Export settings",
+    "flags": [
+      "check URL format"
+    ],
+    "route": "repair"
+  },
+  {
+    "id": "A6",
+    "title": "Cable selection",
+    "flags": [],
+    "route": "editor review"
+  },
+  {
+    "id": "A7",
+    "title": "Headphone mixes",
+    "flags": [
+      "duplicate ID"
+    ],
+    "route": "repair"
+  },
+  {
+    "id": "A7",
+    "title": "Session backups",
+    "flags": [
+      "duplicate ID"
+    ],
+    "route": "repair"
+  }
+]
